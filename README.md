@@ -52,8 +52,6 @@ Follow these instructions to get a copy of the project up and running on your lo
     npm run dev
     ```
 
-Open [http://localhost:9002](http://localhost:9002) with your browser to see the result.
-
 ## Usage
 
 1.  Click the **"New Upload"** button or drag and drop an Excel/CSV file onto the upload area.
